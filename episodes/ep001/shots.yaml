@@ -1,0 +1,298 @@
+# What we see. "at" ties each cut to a spoken word, so a new voice re-times the whole film by itself.
+# Prompts stay in one file per look: config/look.yaml adds the painting style to every one of them.
+episode: ep001
+look: gold
+
+shots:
+  - id: s01
+    at: l01
+    basis: epic
+    kind: video
+    asset: s01.mp4
+    picture: Karna's face as the chariot moves, the city gate shrinking behind him
+    characters: [karna]
+    prompt: >-
+      Vertical close shot of the man standing in a moving open wooden chariot at dawn, face and shoulders filling the
+      upper half, eyes fixed ahead, hair and orange shawl blown back. Far behind him the stone gate of an ancient city
+      grows small in golden dust.
+    animate: >-
+      The chariot rolls forward and rocks gently. Wind moves his hair and shawl, dust drifts behind, and his eyes
+      slowly turn toward someone beside him. Camera holds on his face.
+    particles: dust
+    sfx: [wind, drum]
+
+  - id: s02
+    at: l01/Krishna
+    basis: epic
+    asset: s02.png
+    picture: Krishna stands beside him, one hand on the rail, watching him
+    characters: [karna, krishna]
+    prompt: >-
+      Vertical medium two-shot on an open chariot in golden dawn light. The dark-skinned man in yellow silk rests one
+      hand on the wooden rail and looks at the man in the orange shawl with quiet affection. Empty road and dry fields behind.
+    motion: drift_right
+    particles: dust
+
+  - id: s03
+    at: l02
+    basis: epic
+    kind: video
+    asset: s03.mp4
+    picture: Krishna leans in and speaks
+    characters: [krishna]
+    prompt: >-
+      Vertical close-up of the dark-skinned man in yellow silk leaning in to speak privately, warm dawn light on one
+      cheek, peacock feather stirring, eyes full of knowledge and care.
+    animate: >-
+      He leans slightly closer and speaks a few quiet words with a calm, knowing look. The feather and shawl stir in
+      the wind. Camera pushes in very slowly.
+    particles: dust
+
+  - id: s04
+    at: l02/Kunti's
+    basis: epic
+    asset: s04.png
+    picture: Night river. A young woman's hands let a wicker basket go; the baby inside glows gold
+    prompt: >-
+      Vertical night scene on a dark river. Only the hands and draped sleeves of a young noblewoman are seen at the
+      edge, letting go of a waxed wicker basket. Inside, a sleeping newborn wrapped in cloth glows softly, with tiny
+      gold earrings and a tiny shining golden breastplate. Mist on black water.
+    motion: fall
+    particles: mist
+    enter: flash
+    sfx: [shimmer]
+
+  - id: s05
+    at: l02/five
+    basis: epic
+    asset: s05.png
+    picture: Five warriors on a ridge, black against the sunrise
+    prompt: >-
+      Vertical wide shot, low angle. Five ancient Indian warriors stand in a line on a ridge as pure black silhouettes
+      against a huge rising sun, one with a tall bow, one very broad with a mace. No faces visible.
+    motion: rise
+    particles: dust
+    sfx: [drum]
+
+  - id: s06
+    at: l02/crown
+    basis: epic
+    asset: s06.png
+    picture: A gold crown held out in two dark hands
+    characters: [krishna]
+    prompt: >-
+      Vertical close shot of two dark-skinned hands with gold wristbands holding out a simple ancient gold crown toward
+      the viewer, sunlight flaring on the metal, the giver's yellow silk soft in the background.
+    motion: push
+    strength: 1.3
+    particles: dust
+    sfx: [shimmer]
+
+  - id: s07
+    at: l03
+    basis: epic
+    asset: s07.png
+    picture: The vision. Karna on a royal chariot, a figure behind him raising a white fan
+    characters: [karna]
+    prompt: >-
+      Vertical vision in blazing golden light. The man in the orange shawl stands tall on a royal chariot. Behind him a
+      gentle king, seen only as a glowing backlit silhouette, sweeps a white yak-tail fan. Petals in the air.
+    motion: pull
+    particles: dust
+    enter: fade
+
+  - id: s08
+    at: l03/Bhima
+    basis: epic
+    asset: s08.png
+    picture: A giant silhouette holds a white umbrella over him
+    characters: [karna]
+    prompt: >-
+      Vertical low angle in blazing golden light. An enormous broad-shouldered warrior, only a backlit silhouette, holds
+      a tall white ceremonial umbrella over the man in the orange shawl, who looks up in disbelief.
+    motion: rise
+    particles: dust
+
+  - id: s09
+    at: l03/Arjuna
+    basis: epic
+    kind: video
+    asset: s09.mp4
+    picture: White horses at full gallop, an archer's silhouette at the reins
+    prompt: >-
+      Vertical shot of four white horses galloping straight toward the viewer, pulling a royal chariot through golden
+      dust. The driver is a lean archer seen only as a glowing backlit silhouette holding the reins.
+    animate: >-
+      The four white horses gallop toward the camera, manes flying, golden dust bursting under their hooves. The
+      silhouetted driver leans into the reins. Camera tracks backward ahead of them.
+    particles: dust
+    sfx: [drum]
+
+  - id: s10
+    at: l04
+    basis: epic
+    asset: s10.png
+    picture: Grey morning again. Karna's eyes. He is not surprised
+    characters: [karna]
+    prompt: >-
+      Vertical extreme close-up of the man's eyes and brow in flat grey morning light. No surprise in them, only an old
+      sadness. A strand of black hair crosses his temple.
+    motion: hold
+
+  - id: s10b
+    at: l05
+    basis: epic
+    asset: s04.png   # the river picture again, from further away: same art, new camera, no cost
+    picture: The basket drifts off into the dark
+    motion: pull
+    strength: 1.4
+    focus: [0.5, 0.62]
+    particles: mist
+
+  - id: s11
+    at: l05/charioteer's
+    basis: epic
+    kind: video
+    asset: s11.mp4
+    picture: Radha by the fire with the baby
+    characters: [radha]
+    prompt: >-
+      Vertical intimate interior at night, a mud-walled home lit by one small clay hearth. The woman in cream cotton and
+      an indigo shawl sits cradling a sleeping newborn wrapped in cloth, looking down at him with wonder. Tiny gold
+      glints at the baby's ears. A chariot wheel leans on the wall.
+    animate: >-
+      Firelight flickers over the woman and the baby. She breathes, tilts her head, and a small smile comes. The baby
+      stirs. Camera drifts in slowly.
+    particles: embers
+    flicker: 0.7
+
+  - id: s12
+    at: l05/He
+    basis: epic
+    asset: s12.png
+    picture: One small chariot under an enormous sky
+    prompt: >-
+      Vertical extreme wide shot. One tiny chariot with two standing figures on an endless plain, under a towering sky
+      of gold and slate clouds that fills most of the frame. The whole earth seems to lie around them.
+    motion: rise
+    strength: 1.3
+    particles: mist
+    sfx: [wind]
+
+  - id: s13
+    at: l06
+    basis: epic
+    asset: s13.png
+    picture: Karna turns close to Krishna and asks him to keep it secret
+    characters: [karna, krishna]
+    prompt: >-
+      Vertical tight two-shot in low light. The man in the orange shawl grips the forearm of the dark-skinned man in
+      yellow silk and speaks low and urgently, faces close. The listener's smile has gone.
+    motion: push
+    particles: dust
+
+  - id: s13b
+    at: l06/If
+    basis: epic
+    asset: s13.png   # the same picture, cut in on Karna's face
+    picture: Closer. He means it
+    zoom: 1.7
+    focus: [0.36, 0.34]
+    motion: push
+    particles: dust
+
+  - id: s14
+    at: l06/throne
+    basis: epic
+    asset: s14.png
+    picture: An empty golden throne in a dark hall
+    prompt: >-
+      Vertical shot of an empty ancient Indian throne of carved wood and gold in a dark pillared hall, one shaft of
+      light falling on the seat, dust hanging in the beam.
+    motion: push
+    particles: dust
+
+  - id: s15
+    at: l06/hand
+    basis: epic
+    asset: s15.png
+    picture: Duryodhana on the same throne, crowned, brooding
+    characters: [duryodhana]
+    prompt: >-
+      Vertical low angle of the heavy crowned king in crimson and gold sitting deep in a carved golden throne in a dark
+      pillared hall, chin on fist, torchlight on his jaw, a bronze mace against his knee.
+    motion: push
+    strength: 1.2
+    flicker: 0.6
+    particles: embers
+    sfx: [drum]
+
+  - id: s16
+    at: l07
+    basis: epic
+    asset: s16.png
+    picture: Meteors over the war camp, a black ring around the sun
+    prompt: >-
+      Vertical wide shot of a vast ancient war camp at dusk, tents, banners and restless elephants. Above it a dim sun
+      circled by a black ring, and meteors streaking down a red and iron-grey sky. Dark birds wheel.
+    motion: rise
+    particles: embers
+    sfx: [wind]
+
+  - id: s17
+    at: l07/held
+    basis: epic
+    asset: s17.png
+    picture: Karna holds Krishna close
+    characters: [karna, krishna]
+    prompt: >-
+      Vertical medium shot on the halted chariot at last light. The man in the orange shawl embraces the dark-skinned
+      man in yellow silk, pressing him to his chest, eyes closed. The other man's hand rests on his back.
+    motion: push
+    strength: 0.8
+    particles: dust
+
+  - id: s18
+    at: l07/Then
+    basis: epic
+    asset: s18.png
+    picture: Karna rides away on his own gold chariot, toward the dark camp
+    characters: [karna]
+    prompt: >-
+      Vertical wide shot from behind. The man in the orange shawl rides away on a chariot decked with gold toward a dark
+      camp under a red sky, small and alone in the frame, long shadow behind him.
+    motion: pull
+    particles: embers
+    sfx: [drum]
+
+  - id: s19
+    at: l08
+    basis: fiction
+    kind: video
+    asset: s19.mp4
+    picture: The gold world cracks to teal. The chariot turns the other way, Karna still beside Krishna
+    characters: [karna, krishna]
+    prompt: >-
+      Vertical wide shot in cold teal dawn light. The open chariot wheels around to face a bright camp with white
+      banners. The man in the orange shawl stands beside the dark-skinned man in yellow silk, both looking ahead.
+    animate: >-
+      The chariot swings around in a wide turn, wheels throwing up teal-lit dust, and straightens toward the bright
+      camp. The two men stand side by side. The man in orange lifts his chin.
+    enter: fracture
+    particles: mist
+    sfx: [crack]
+
+  - id: s20
+    at: l08/chariot
+    offset: 1.1
+    basis: fiction
+    kind: card
+    asset: s20.png
+    picture: End card over a teal battlefield at sunrise
+    prompt: >-
+      Vertical wide shot of an empty battlefield at teal sunrise, mist low on the ground, one broken gold-decked chariot
+      wheel standing upright in the foreground, large clear sky above.
+    motion: push
+    particles: mist
+    text: What if Karna switched sides?
+    sfx: [drum]

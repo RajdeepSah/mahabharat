@@ -1,0 +1,7 @@
+# off, dry-run or live. Live also needs KATHA_ALLOW_LIVE in .env and an approved episode.
+platforms:
+  youtube: dry-run
+  facebook: dry-run
+
+# true lets the worker approve on its own, but only after 10 clean approvals in a row by you.
+unattended: false

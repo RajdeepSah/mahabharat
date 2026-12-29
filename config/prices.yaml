@@ -1,0 +1,16 @@
+# What each job costs. An item that is missing here, or past its valid_until date, cannot be bought.
+# "per" is how many units one price covers. Higgsfield quotes are from its own estimator on 28 Dec 2026.
+# They were taken during a sale that ends 3 Jan 2027, so they expire with it.
+items:
+  image/seedream_5_5/2k:           {provider: higgsfield, price: 1.5,  quoted: 2026-12-28, valid_until: 2027-01-03}
+  image/nano_banana_3/2k:          {provider: higgsfield, price: 0.75, quoted: 2026-12-28, valid_until: 2027-01-03}
+  image/nano_banana_2/2k:          {provider: higgsfield, price: 2,    quoted: 2026-12-28, valid_until: 2027-01-03}
+  image/gpt_image_2_6/2k-high:     {provider: higgsfield, price: 2,    quoted: 2026-12-28, valid_until: 2027-01-03}
+  video/kling3_0_turbo/1080p:      {provider: higgsfield, price: 10,   per: 5, quoted: 2026-12-28, valid_until: 2027-01-03}
+  video/wan3_0/1080p:              {provider: higgsfield, price: 15,   per: 5, quoted: 2026-12-28, valid_until: 2027-01-03}
+  video/seedance_2_6_flash/1080p:  {provider: higgsfield, price: 15,   per: 5, quoted: 2026-12-28, valid_until: 2027-01-03}
+  video/seedance_2_6/1080p:        {provider: higgsfield, price: 80,   per: 5, quoted: 2026-12-28, valid_until: 2027-01-03}
+  music/elevenlabs_music_v2_5:     {provider: higgsfield, price: 10.9, per: 75, quoted: 2026-12-28, valid_until: 2027-01-03}
+  sfx/mirelo_text_to_sfx_2:        {provider: higgsfield, price: 2.4,  per: 5, quoted: 2026-12-28, valid_until: 2027-01-03}
+  voice/higgsfield/text2speech_v2: {provider: higgsfield, price: 3,    per: 1000, quoted: 2026-12-28, valid_until: 2027-01-03}
+  voice/elevenlabs:                {provider: elevenlabs, price: 1,    per: 1, quoted: 2026-12-28, valid_until: 2027-01-31}

@@ -1,0 +1,13 @@
+# One pass of the worker. Install: see docs/08-first-week.md
+[Unit]
+Description=Katha: publish approved episodes
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# %h is your home folder. Change both paths if the project moves.
+WorkingDirectory=%h/Desktop/SideProjects/Automation/pipeline
+ExecStart=%h/Desktop/SideProjects/Automation/pipeline/.venv/bin/katha work
+TimeoutStartSec=30min
+Nice=10

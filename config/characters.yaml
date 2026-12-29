@@ -1,0 +1,55 @@
+# The design rules for each person. `katha check` reads "never" and refuses a prompt that breaks it.
+# "text" is what the epic says. "ours" is what we invented, so nobody mistakes it for scripture.
+# "called" is how prompts name a person. Never the real name: it may pull in a TV actor's face.
+# "keep" goes into every prompt that shows them. Shots wait until you set "approved: true".
+
+karna:
+  sheet: assets/library/characters/karna/sheet-v1.png
+  approved: false
+  called: the man in the orange shawl
+  keep: ears, chest and head bare of any metal except the small sun pendant
+  text:
+    - Tall and radiant. As a baby his skin was "bright as burnished copper" (Vana 306).
+    - He cut off his natural armour and earrings for Indra, and was promised no scar (Vana 308).
+  ours: Curly shoulder-length hair, close beard, burnt-orange shawl, bronze bands, sun pendant, bare head.
+  colours: ivory, burnt orange, bronze
+  never: [armour, armor, breastplate, earring, scar, crown]
+  why: he gave the armour and earrings to Indra before this scene, and Indra promised he would carry no scar
+
+krishna:
+  sheet: assets/library/characters/krishna/sheet-v4.png   # earlier ones: grey paint, too light, too dark to read
+  approved: false
+  called: the dark-skinned man in yellow silk
+  keep: natural, deep dark brown skin, darker than everyone else, with the eyes and face always readable
+  text:
+    - Eyes like lotus leaves, a voice "deep as that of newly-risen clouds" (Udyoga 140, 141).
+    - He smiles as he answers Karna's refusal (Udyoga 142).
+  ours: Peacock feather and yellow silk come from later devotional tradition, kept because viewers expect them.
+  colours: bright yellow, gold, deep brown skin with cool shadows
+  never: [armour, armor, weapon, sword, flute]
+  why: he comes to this meeting as an envoy, not as a fighter or as the young cowherd
+
+radha:
+  sheet: assets/library/characters/radha/sheet-v2.png   # v1 had a nose stud nobody asked for
+  approved: false
+  called: the woman in cream cotton and an indigo shawl
+  keep: a string of terracotta beads is the only ornament
+  text:
+    - Karna's foster mother, wife of the charioteer Adhiratha (Vana 307).
+    - '"Unparalleled on earth for beauty" (Vana 307). Her milk came the day he arrived (Udyoga 141).'
+  ours: Cream cotton with an indigo border, indigo shawl, terracotta beads.
+  colours: cream, faded indigo, terracotta
+  never: [crown, gold necklace, silk, nose ring, nose stud, flute]
+  why: she is a charioteer's wife. She is not the Radha of the Krishna stories
+
+duryodhana:
+  sheet: assets/library/characters/duryodhana/sheet-v1.png
+  approved: false
+  called: the crowned king in crimson and gold
+  keep: heavily built, always wearing the tiered gold crown
+  text:
+    - King of the Kurus and master of the mace. He gave Karna thirteen years of kingship (Udyoga 141).
+  ours: Tiered gold crown with garnets, turned-up moustache, heavy build.
+  colours: crimson, gold
+  never: [blue skin, peacock]
+  why: those belong to Krishna, and the two must never be confused at a glance

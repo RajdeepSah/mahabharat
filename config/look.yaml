@@ -1,0 +1,13 @@
+# The painting style added to every prompt (see them with `katha prompts ep001`), so all episodes look like one show.
+paint: >-
+  Painterly realism: a museum-quality oil painting in the tradition of late nineteenth-century Indian academic realism.
+  Lifelike anatomy, believable skin and true cloth weight, visible confident brushwork that is broad in the cloth and
+  background and finer in faces, faint canvas weave. Ancient India: unstitched draped cloth, wood, bronze, clay, stone.
+gold: Warm gold and umber palette, low sun, deep soft shadows.
+teal: Cold teal and silver palette with one warm accent, clear morning light, crisp air.
+layout: Main subject in the upper two thirds. Keep the lower third calm and darker for captions. No lettering, no border.
+references: >-
+  Use the reference sheets for faces, hair, skin, build and costume. Keep each person exactly as shown there.
+movement: >-
+  The painting itself comes alive. Keep the oil paint, faces, costumes, colours and light exactly as in the first frame.
+  Natural human movement, one continuous shot. Nobody and nothing new enters. No lettering.

@@ -1,0 +1,159 @@
+# The scene bank: moments worth filming, found by searching and reading the book.
+# See them ranked, with every quote checked:  katha scenes
+# Scores are 1 to 5 and are my judgement. "new_cast" is how many people still need a character sheet.
+# "turn" is what the epic says happens. "what_if" is the door into our own fiction.
+
+- id: karna-refuses
+  title: The Man Who Was Offered Everything
+  hook: Seven days before the war, he was offered the winning side.
+  turn: Krishna offers Karna the throne and five brothers. Karna already knows the secret, and says no.
+  what_if: What if he had stayed on the chariot?
+  drama: 5
+  suspense: 4
+  surprise: 5
+  new_cast: 0
+  used: ep001
+  sources:
+    - {ref: Udyoga 140, quote: "install thee as the lord of the whole earth"}
+    - {ref: Udyoga 141, quote: "I know all that thou hast said unto me"}
+
+- id: kunti-bargain
+  title: Always Five
+  hook: A mother begs her son not to kill her other sons. He makes her a promise with a hole in it.
+  turn: Karna swears to spare every brother except Arjuna, so Kunti will always have five sons. One way or the other.
+  what_if: What if Kunti had told all six of them that night?
+  drama: 5
+  suspense: 4
+  surprise: 5
+  new_cast: 1
+  sources:
+    - {ref: Udyoga 146, quote: "the number of thy sons will never be less than five"}
+
+- id: armour
+  title: The Beggar at Noon
+  hook: He was born unkillable. A beggar asked for the part of him that made him so.
+  turn: Karna cuts the armour from his own body and hands it to a god in disguise, on the enemy's behalf.
+  what_if: What if he had kept it?
+  drama: 5
+  suspense: 4
+  surprise: 5
+  new_cast: 1
+  sources:
+    - {ref: Vana 308, quote: "cutting off (from thy person) this coat of mail born with thy body"}
+    - {ref: Vana 308, quote: "my mail and ear-rings I am unable to"}
+
+- id: wheel
+  title: He Only Knew the Way In
+  hook: His father taught him how to break in. He never got to the part about getting out.
+  turn: Abhimanyu warns everyone, goes in anyway, and the men who promised to follow are shut out behind him.
+  what_if: What if one brother had made it through the gap?
+  drama: 5
+  suspense: 5
+  surprise: 4
+  new_cast: 3
+  sources:
+    - {ref: Drona 33, quote: "I shall not be able, however, to come out if any kind of danger overtakes me"}
+    - {ref: Drona 33, quote: "protecting thee on all sides"}
+    - {ref: Drona 72, quote: "did not teach him how to come out of that array"}
+    - {ref: Drona 73, quote: "in consequence of the boon granted to him by Rudra, checked all of us"}
+
+- id: bhishma-tells
+  title: How to Kill Me
+  hook: They could not beat him. So one night they walked into his tent and asked him how.
+  turn: Bhishma tells the boys he raised exactly how to kill him.
+  what_if: What if Arjuna could not make himself shoot?
+  drama: 5
+  suspense: 4
+  surprise: 5
+  new_cast: 3
+  sources:
+    - {ref: Bhishma 108, quote: "Tell us the means of thy own death"}
+    - {ref: Bhishma 108, quote: "let Arjuna, keeping Sikhandin before him, attack me with his sharp shafts"}
+
+- id: thumb
+  title: The Fee
+  hook: The best archer alive taught himself in a forest. His teacher came to collect.
+  turn: Drona asks for his right thumb. Ekalavya cuts it off cheerfully. Years later Krishna admits why it mattered.
+  what_if: What if Ekalavya had said no, and gone to war?
+  drama: 5
+  suspense: 3
+  surprise: 5
+  new_cast: 3
+  sources:
+    - {ref: Adi 134, quote: "I should like then to have the thumb of thy right hand"}
+    - {ref: Drona 181, quote: "was incapable of being vanquished in battle"}
+
+- id: dance
+  title: Why Is Krishna Dancing?
+  hook: Their bravest son was dead. Everyone wept. Krishna danced.
+  turn: Karna has just spent, on Ghatotkacha, the one weapon he was saving for Arjuna.
+  what_if: What if Karna had waited one more day?
+  drama: 5
+  suspense: 4
+  surprise: 5
+  new_cast: 2
+  sources:
+    - {ref: Drona 180, quote: "he began to dance in a transport of joy"}
+    - {ref: Drona 182, quote: "been made fruitless through Ghatotkacha"}
+
+- id: elephant
+  title: The Elephant with a Man's Name
+  hook: The most honest man in the world was asked to tell one lie.
+  turn: They kill an elephant named Aswatthaman so Yudhishthira can almost tell the truth about Drona's son.
+  what_if: What if he had refused?
+  drama: 5
+  suspense: 4
+  surprise: 5
+  new_cast: 3
+  sources:
+    - {ref: Drona 191, quote: "huge elephant named Aswatthaman"}
+    - {ref: Drona 191, quote: "Yudhishthira accepted it with great difficulty"}
+    - {ref: Drona 191, quote: "had stayed at a height of four fingers' breadth from the surface of the earth"}
+
+- id: lake
+  title: Choose One Brother
+  hook: Four brothers lay dead beside a lake. A voice said he could have one back.
+  turn: Yudhishthira does not pick Arjuna or Bhima. He picks his stepmother's son, so that she too has one left.
+  what_if: What if he had chosen the one he needed most?
+  drama: 4
+  suspense: 5
+  surprise: 5
+  new_cast: 2
+  sources:
+    - {ref: Vana 311, quote: "Let Nakula, therefore, revive"}
+
+- id: question
+  title: The Question Nobody Answered
+  hook: He gambled away himself, and then his wife. She asked which came first.
+  turn: One legal question from Draupadi silences a hall full of kings.
+  what_if: What if one elder had stood up and answered her?
+  drama: 5
+  suspense: 4
+  surprise: 4
+  new_cast: 3
+  sources:
+    - {ref: Sabha 66, quote: "whom he hath lost first, himself, or me"}
+
+- id: army-or-friend
+  title: The Army or the Friend
+  hook: He could have ten crore soldiers, or one man who had sworn not to fight.
+  turn: Arjuna, choosing first, takes the unarmed man.
+  what_if: What if Arjuna had taken the army?
+  drama: 3
+  suspense: 3
+  surprise: 4
+  new_cast: 1
+  sources:
+    - {ref: Udyoga 7, quote: "I alone, resolved not to fight on the field"}
+
+- id: sunset
+  title: The Sun That Did Not Set
+  hook: He swore to kill one man before sunset, or walk into the fire himself. Then the sky went dark.
+  turn: Krishna makes the dark himself, and the enemy lift their heads to look.
+  what_if: What if nobody had looked up?
+  drama: 4
+  suspense: 5
+  surprise: 5
+  new_cast: 2
+  sources:
+    - {ref: Drona 145, quote: "created that darkness"}

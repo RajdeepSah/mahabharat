@@ -1,0 +1,17 @@
+# How narrators should say each name. "ipa" is for Kokoro, "say" is a respelling for other voices.
+# Sanskrit th, dh and bh are a t, d and b with a puff of breath, never the English "th" in "this".
+Mahabharata:  {ipa: mˌɑːhɑːbˈɑːɹətə, say: Mahaa-bhaaruh-tuh}
+Karna:        {ipa: kˈɑːɹnə,          say: Kar-nuh}
+Krishna:      {ipa: kɹˈɪʃnə,          say: Krish-nuh}
+Kunti:        {ipa: kˈʊnti,           say: Koon-tee}
+Radha:        {ipa: ɹˈɑːdɑː,          say: Raa-dhaa}
+Yudhishthira: {ipa: jʊdˈɪʃtɪɹə,       say: Yoo-dish-ti-ruh}
+Bhima:        {ipa: bˈiːmə,           say: Bhee-muh}
+Arjuna:       {ipa: ˈɑːɹdʒʊnə,        say: Ar-joo-nuh}
+Duryodhana:   {ipa: dʊɹjˈoʊdənə,      say: Door-yo-dhuh-nuh}
+Pandava:      {ipa: pˈɑːndəvə,        say: Paan-duh-vuh}
+Pandavas:     {ipa: pˈɑːndəvəz,       say: Paan-duh-vuhz}
+Hastinapura:  {ipa: hˌʌstɪnɑːpˈʊɹə,   say: Hus-ti-naa-poor-uh}
+Indra:        {ipa: ˈɪndɹə,           say: In-druh}
+Bhishma:      {ipa: bˈiːʃmə,          say: Bheesh-muh}
+Drona:        {ipa: dɹˈoʊnə,          say: Dro-nuh}

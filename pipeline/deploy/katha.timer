@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Katha worker every evening
+
+[Timer]
+OnCalendar=*-*-* 18:00
+# If the laptop was off or asleep at six, run as soon as it is back.
+Persistent=true
+RandomizedDelaySec=5min
+
+[Install]
+WantedBy=timers.target

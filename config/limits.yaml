@@ -1,0 +1,5 @@
+# Hard stops. The code refuses a job that would pass any of these; it never asks to go over.
+max_attempts_per_shot: 3
+providers:
+  higgsfield: {unit: credits,    episode: 600,   month: 2000}
+  elevenlabs: {unit: characters, episode: 10000, month: 30000}

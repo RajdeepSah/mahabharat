@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# rebuilt by setup, or too large for git
+.python/
+pipeline/.venv/
+pipeline/models/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# made by the pipeline
+state/
+episodes/*/renders/
+episodes/*/voicetest/
+episodes/*/audio/
+episodes/*/assets/placeholder/
+machine-check.json
+PAUSE

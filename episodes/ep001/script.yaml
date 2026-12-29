@@ -1,0 +1,122 @@
+# Episode 1. Edit the words here; everything else follows from them.
+id: ep001
+series: Katha
+title: The Man Who Was Offered Everything
+hook: He was offered the winning side
+translation: K. M. Ganguli (public domain in the US), Project Gutenberg ebooks 15474 and 15475
+
+lines:
+  - id: l01
+    basis: epic
+    delivery: Quiet, measured narration
+    text:
+      en: Seven days before the war, Karna was offered the winning side. Krishna took him up on his own chariot, and told him a secret.
+    sources:
+      - ref: Udyoga 142
+        quote: Seven days after, will be the day of the new moon. Let the battle commence then
+      - ref: Udyoga 142
+        quote: The victory of the Pandavas, therefore, is very certain
+      - ref: Udyoga 140
+        quote: took Karna upon his car and went out (of our city)
+      - ref: Udyoga 141
+        quote: keeping for ever this our discourse a secret
+    pause_after: 0.6
+
+  - id: l02
+    basis: adapted
+    delivery: Low, confiding voice
+    change: Krishna's long speech is cut short and put into modern words.
+    text:
+      en: You are no charioteer's son. You are Kunti's firstborn. The five men you came to fight are your brothers. And the crown is yours.
+    sources:
+      - ref: Udyoga 140
+        quote: let the Pandavas know thee as a son of Kunti born before Yudhishthira
+      - ref: Udyoga 140
+        quote: install thee as the lord of the whole earth
+    pause_after: 0.45
+
+  - id: l03
+    basis: epic
+    delivery: Slowly, with growing wonder
+    text:
+      en: Yudhishthira will fan you. Bhima will hold your umbrella. Arjuna will drive your chariot.
+    sources:
+      - ref: Udyoga 140
+        quote: Holding the white chamara in his hand (for fanning thee), let Yudhishthira
+      - ref: Udyoga 140
+        quote: hold the white umbrella over thy head
+      - ref: Udyoga 140
+        quote: Arjuna then will drive thy car
+    pause_after: 0.9
+
+  - id: l04
+    basis: epic
+    delivery: Very quiet, unsurprised
+    text:
+      en: Karna already knew.
+    sources:
+      - ref: Udyoga 141
+        quote: I know all that thou hast said unto me
+    pause_after: 0.8
+
+  - id: l05
+    basis: adapted
+    delivery: Warm, tender narration
+    change: The text names his whole foster family. We name Radha alone.
+    text:
+      en: But when Kunti gave him up, a charioteer's wife named Radha fed him. He would not trade her for the whole earth.
+    sources:
+      - ref: Udyoga 141
+        quote: from her affection for me, Radha's breasts were filled with milk that very day
+      - ref: Udyoga 141
+        quote: I cannot venture to destroy those bonds even for the sake of the whole earth or heaps of gold
+    pause_after: 0.6
+
+  - id: l06
+    basis: epic
+    delivery: Low, urgent voice
+    text:
+      en: He asked one thing. Hide this. If Yudhishthira learns who I am, he will give me the throne. And I would hand it to Duryodhana, who made me a king.
+    sources:
+      - ref: Udyoga 141
+        quote: Thou must, however, conceal this our discourse for the present
+      - ref: Udyoga 141
+        quote: he will never accept the kingdom
+      - ref: Udyoga 141
+        quote: certainly make it over to Duryodhana only
+      - ref: Udyoga 141
+        quote: my connection with Duryodhana of Dhritarashtra's race, I have, O Krishna, enjoyed sovereignty for thirteen years
+      - ref: Adi 138
+        quote: I will install Karna as king of Anga
+    pause_after: 0.7
+
+  - id: l07
+    basis: epic
+    delivery: Calm, heavy with sorrow
+    text:
+      en: He knew which side would lose. He held Krishna close, and said they would meet again in heaven. Then he went back.
+    sources:
+      - ref: Udyoga 143
+        quote: the defeat of Dhritarashtra's son and the victory of Yudhishthira
+      - ref: Udyoga 143
+        quote: we shall certainly meet in heaven
+      - ref: Udyoga 143
+        quote: Karna closely pressed Madhava to his bosom
+      - ref: Udyoga 143
+        quote: riding on his own car decked with gold
+    pause_after: 1.3
+
+  - id: l08
+    basis: fiction
+    delivery: Softly, wondering
+    text:
+      en: But what if he had stayed on the chariot?
+      hi: पर अगर वह रथ से उतरता ही नहीं, तो?   # draft for the voice test; check the wording
+    pause_after: 0.3
+
+tail: 3.2
+
+description: |
+  Seven days before the Mahabharata war, Krishna offers Karna a crown, five brothers and the winning side.
+  This is what the epic says he did with it. The last scene is ours.
+tags: [Mahabharata, Karna, Krishna, Indian epics, mythology, animated story]

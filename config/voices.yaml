@@ -1,0 +1,41 @@
+# Every narrator the pipeline can use. Render with one by name: katha render ep001 --voice mine
+
+standin:            # free and local; used until the voice test picks a winner
+  engine: kokoro
+  voice: bm_george
+  speed: 0.86
+  pause: 0.34
+
+standin-b:
+  engine: kokoro
+  voice: af_heart
+  speed: 0.86
+  pause: 0.34
+
+standin-c:
+  engine: kokoro
+  voice: am_michael
+  speed: 0.86
+  pause: 0.34
+
+mine:               # AI copy of your voice, made on elevenlabs.io from 1-2 minutes of clean speech
+  engine: elevenlabs
+  voice_env: ELEVENLABS_VOICE_MINE
+  model: eleven_v4
+  settings: {stability: 0.45, similarity_boost: 0.85}   # the only two settings v4 has
+  names: ipa        # how it is told to say names: ipa, say or plain (config/pronunciation.yaml)
+
+stock:              # the best ElevenLabs narrator of three
+  engine: elevenlabs
+  voice_env: ELEVENLABS_VOICE_STOCK
+  model: eleven_v4
+  settings: {stability: 0.45, similarity_boost: 0.75}
+  names: ipa
+
+mine-higgsfield:    # AI copy of your voice made in Higgsfield; files go in episodes/<id>/audio/in-higgsfield/l01.mp3 ...
+  engine: files
+  folder: in-higgsfield
+
+me:                 # you, reading it yourself: episodes/<id>/audio/in-me/l01.wav ...
+  engine: files
+  folder: in-me

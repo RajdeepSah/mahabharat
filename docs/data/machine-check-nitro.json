@@ -1,0 +1,13 @@
+{
+  "system": "Linux 7.0.0-56-generic",
+  "cpu": "AMD Ryzen 7 6800H with Radeon Graphics",
+  "cores": 16,
+  "memory_gb": 14.8,
+  "memory_free_gb": 4.2,
+  "disk_free_gb": 694,
+  "python": "3.14.4",
+  "maths_seconds": 0.56,
+  "encode_fps": 37.9,
+  "note": "",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU, 8192 MiB"
+}
